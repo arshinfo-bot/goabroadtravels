@@ -12,6 +12,7 @@
 .enquiry-form{max-width:48rem;margin-block:1.35rem}.enquiry-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}.enquiry-form label{display:grid;gap:.3rem;font-weight:650}.enquiry-form select,.enquiry-form input{width:100%;min-height:44px;padding:.5rem .65rem;font:inherit;color:var(--ink);background:white;border:1px solid #8799ad;border-radius:.35rem}.enquiry-form .actions{margin-top:1rem}.enquiry-form button{border:0;font:inherit;font-weight:750;cursor:pointer}.enquiry-form button.email{background:var(--navy);color:white}.enquiry-form :focus-visible{outline:3px solid #6b50db;outline-offset:3px}.contact-direct{margin-top:1rem}
 @media(max-width:540px){.enquiry-fields{grid-template-columns:1fr}}
 @media(max-width:700px){.hero .wrap,.grid{grid-template-columns:1fr}.hero .wrap{gap:1.3rem}main section{padding-block:2.35rem}}
+.roles-grid{gap:1.35rem}.role-card{padding:0;overflow:hidden;display:flex;flex-direction:column}.role-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#e4edf4}.role-content{padding:1.25rem 1.4rem;flex:1;display:flex;flex-direction:column}.role-content ul{padding-left:1.2rem;margin:.5rem 0 1rem}.role-content .actions{margin-top:auto;gap:.65rem}.role-content .button{font-size:.92rem}.role-content .secondary-role{border:1px solid var(--line);background:#f3f7fa}.role-content .note{font-size:.92rem}
 </style>
 </head>
 <body>
@@ -24,14 +25,28 @@
 <aside class="promise"><strong>Work for up to 8 months</strong><p>Under Section 15d of the German Employment Ordinance, short-term employment can last up to eight months in a 12-month period. Eligibility depends on the employer, the position and the available quota.</p></aside>
 </div></section>
 
-<section class="wrap" id="roles"><h2>Which role are you looking for?</h2>
-<div class="grid">
-<article class="card"><h3>Warehouse &amp; packing</h3><p>Warehouse assistant, order picker, packaging assistant and related jobs.</p></article>
-<article class="card"><h3>Cleaning &amp; housekeeping</h3><p>Cleaner, hotel room attendant and other housekeeping roles.</p></article>
-<article class="card"><h3>Restaurants &amp; catering</h3><p>Waiter, waitress, cook, kitchen assistant and related roles.</p></article>
-<article class="card"><h3>Other temporary roles</h3><p>Choose “Other” in the enquiry form and tell us what kind of work you’re looking for.</p></article>
+<section class="wrap" id="roles"><h2>Explore job roles in Germany</h2>
+<p>Select a role to check current vacancies. The photos illustrate the type of work.</p>
+<div class="grid roles-grid">
+<article class="card role-card">
+<img src="photos/warehouse.webp" width="640" height="426" loading="lazy" decoding="async" alt="Warehouse worker scanning parcels in a distribution centre">
+<div class="role-content"><h3>Warehouse &amp; order picking</h3><ul><li>Pick orders using a list or handheld scanner.</li><li>Sort, label and move stock to the dispatch area.</li></ul><p class="note">Some roles involve lifting, standing and working shifts.</p><div class="actions"><a class="button" href="#contact" data-role="Warehouse assistant" aria-label="Enquire about Warehouse assistant roles">Warehouse assistant</a><a class="button secondary-role" href="#contact" data-role="Order picker" aria-label="Enquire about Order picker roles">Order picker</a></div></div>
+</article>
+<article class="card role-card">
+<img src="photos/packaging.webp" width="640" height="426" loading="lazy" decoding="async" alt="Packaging worker sealing a carton at a packing station">
+<div class="role-content"><h3>Packaging &amp; dispatch</h3><ul><li>Check items, pack orders and apply shipping labels.</li><li>Prepare boxes for dispatch and keep the workstation organised.</li></ul><p class="note">Accuracy and following packing and safety instructions are important.</p><div class="actions"><a class="button" href="#contact" data-role="Packaging assistant" aria-label="Enquire about Packaging assistant roles">Packaging assistant</a></div></div>
+</article>
+<article class="card role-card">
+<img src="photos/housekeeping.webp" width="640" height="426" loading="lazy" decoding="async" alt="Hotel room attendant making a bed with fresh linen">
+<div class="role-content"><h3>Cleaning &amp; hotel housekeeping</h3><ul><li>Clean rooms, bathrooms or shared areas as assigned.</li><li>Hotel room attendants may change linen and restock guest supplies.</li></ul><p class="note">The work schedule and areas covered depend on the employer.</p><div class="actions"><a class="button" href="#contact" data-role="Cleaner" aria-label="Enquire about Cleaner roles">Cleaner</a><a class="button secondary-role" href="#contact" data-role="Hotel room attendant" aria-label="Enquire about Hotel room attendant roles">Hotel room attendant</a></div></div>
+</article>
+<article class="card role-card">
+<img src="photos/hospitality.webp" width="640" height="426" loading="lazy" decoding="async" alt="Restaurant server and cook at a service counter">
+<div class="role-content"><h3>Restaurant service &amp; kitchen</h3><ul><li>Service staff may take orders, serve meals and reset tables.</li><li>Cooks prepare dishes. Kitchen assistants may prepare ingredients, wash dishes and keep workstations clean.</li></ul><p class="note">Language, experience and hygiene training requirements depend on the role.</p><div class="actions"><a class="button" href="#contact" data-role="Waiter or waitress" aria-label="Enquire about Waiter or waitress roles">Waiter or waitress</a><a class="button secondary-role" href="#contact" data-role="Cook" aria-label="Enquire about Cook roles">Cook</a><a class="button secondary-role" href="#contact" data-role="Kitchen assistant" aria-label="Enquire about Kitchen assistant roles">Kitchen assistant</a></div></div>
+</article>
 </div>
-<p class="note">Contact us to confirm current availability, employer, work location, salary and start date for a specific vacancy.</p></section>
+<p class="note">For a confirmed vacancy, ask us for the employer, work location, pay, weekly hours, shift schedule, start date, contract duration and any language or experience requirements. For other roles, select “Other” in the enquiry form.</p>
+</section>
 
 <section class="soft" id="process"><div class="wrap"><h2>From enquiry to visa appointment</h2>
 <ol>
@@ -55,7 +70,7 @@
 <label>Name<input name="name" autocomplete="name" maxlength="80" required></label>
 <label>Country of residence<input name="country" autocomplete="country-name" maxlength="70" required placeholder="e.g. India, UAE or Malaysia"></label>
 <label>Passport nationality<input name="nationality" maxlength="70" required></label>
-<label>Preferred role<select name="role" required><option value="">Select a role</option><option>Warehouse assistant</option><option>Packaging assistant</option><option>Cleaner</option><option>Hotel room attendant</option><option>Waiter or waitress</option><option>Cook</option><option>Kitchen assistant</option><option>Other</option></select></label>
+<label>Preferred role<select name="role" required><option value="">Select a role</option><option>Warehouse assistant</option><option>Order picker</option><option>Packaging assistant</option><option>Cleaner</option><option>Hotel room attendant</option><option>Waiter or waitress</option><option>Cook</option><option>Kitchen assistant</option><option>Other</option></select></label>
 <label>Relevant experience or preferred role (optional)<input name="experience" maxlength="150"></label>
 <label>Available from (optional)<input type="month" name="available"></label>
 </div>
@@ -69,6 +84,13 @@
 <script>
 const form = document.getElementById('jobs-enquiry');
 const subject = 'Short-term jobs in Germany enquiry';
+const roleSelect = form.elements.namedItem('role');
+
+for (const link of document.querySelectorAll('[data-role]')) {
+  link.addEventListener('click', () => {
+    roleSelect.value = link.dataset.role;
+  });
+}
 
 form.addEventListener('submit', event => {
   event.preventDefault();
