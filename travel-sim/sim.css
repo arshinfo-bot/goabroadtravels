@@ -1,0 +1,3 @@
+.sim-table { min-width:720px; }
+.sim-table tbody a,.sim-sources a { color:var(--teal); font-weight:700; }
+.sim-actions { margin-top:1.35rem; }
