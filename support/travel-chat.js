@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const whatsappNumber = '4917661686063';
+  const whatsappNumber = '4915560310307';
   const whatsapp = message => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
   const topics = [

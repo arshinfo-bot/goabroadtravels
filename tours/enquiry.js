@@ -80,7 +80,7 @@ form.addEventListener('submit', event => {
   const subject = encodeURIComponent(`Tour enquiry — ${packageName}`);
   const messageText = encodeURIComponent(body);
   document.querySelector('#email-link').href = `mailto:info@goabroadtravels.de?subject=${subject}&body=${messageText}`;
-  document.querySelector('#wa-link').href = `https://wa.me/4917661686063?text=${messageText}`;
+  document.querySelector('#wa-link').href = `https://wa.me/4915560310307?text=${messageText}`;
   message.hidden = false;
   document.querySelector('#message-title').focus();
 });
