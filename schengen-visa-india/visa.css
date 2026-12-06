@@ -1,0 +1,25 @@
+.visa-intro { color:white; background:var(--deep); }
+.visa-intro .wrap { padding-block:clamp(3rem,7vw,6rem); }
+.visa-intro .eyebrow { color:var(--gold); }
+.visa-intro h1 { max-width:860px; font-size:clamp(2.85rem,7vw,5.75rem); }
+.visa-intro p:not(.eyebrow) { max-width:42rem; color:#e4edea; }
+.visa-intro .actions,.visa-steps { margin-top:1.35rem; }
+.visa-table-wrap { overflow:auto; margin:1.5rem 0 0; border:1px solid var(--line); border-radius:.75rem; background:#fff; }
+.visa-table-wrap:focus-visible { outline:3px solid #b46504; outline-offset:3px; }
+.visa-table { border-collapse:collapse; width:100%; min-width:540px; }
+.visa-table caption { padding:1rem; text-align:left; font-weight:750; color:var(--teal); }
+.visa-table th,.visa-table td { border-top:1px solid var(--line); text-align:right; padding:.75rem 1rem; }
+.visa-table th:first-child { text-align:left; }
+.visa-table thead,.visa-table tfoot { background:var(--pale); font-weight:750; }
+.visa-table tbody td { font-variant-numeric:tabular-nums; }
+.visa-flag { font-size:1.16rem; margin-inline-end:.28rem; white-space:nowrap; }
+.visa-year { margin:1rem 0; padding:1rem; border:1px solid var(--line); border-radius:.75rem; background:#fff; }
+.visa-year .visa-table-wrap { margin-top:.85rem; }
+.visa-source { margin-top:1rem; }
+.visa-help { display:grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); align-items:start; gap:2rem; }
+.visa-help aside a { color:var(--teal); font-weight:700; }
+body > footer { padding-bottom:5rem !important; }
+@media (max-width:760px) {
+  .visa-help { grid-template-columns:1fr; gap:1.3rem; }
+  .visa-table th,.visa-table td { padding:.65rem; }
+}
